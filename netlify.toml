@@ -16,3 +16,34 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# Times Ninja: timesninja.gyankosh.ca serves /timesninja at its root.
+[[redirects]]
+  from = "https://timesninja.gyankosh.ca/privacy"
+  to = "/timesninja/privacy/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://timesninja.gyankosh.ca/"
+  to = "/timesninja/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://timesninja.gyankosh.ca/*"
+  to = "/timesninja/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/timesninja"
+  to = "https://timesninja.gyankosh.ca/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/timesninja/*"
+  to = "https://timesninja.gyankosh.ca/:splat"
+  status = 301
+  force = true
