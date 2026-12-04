@@ -29,25 +29,40 @@
 <body>
 
 <header class="wrap site-header">
-  <a class="brand" href="#top">
+  <a class="brand" href="#top" aria-label="Times Ninja home">
     <img src="/assets/icon-80.png" alt="" width="40" height="40">
     <span>Times Ninja</span>
   </a>
-  <nav aria-label="Site" class="pills">
+  <nav aria-label="Site" class="navlinks">
     <a href="#how">How it works</a>
     <a href="#parents">For parents</a>
     <a href="#price">Price</a>
   </nav>
 </header>
 
+<div class="quickbar" aria-hidden="true">
+  <div class="wrap quickbar-row">
+    <a class="brand" href="#top" tabindex="-1" aria-label="Times Ninja home">
+      <img src="/assets/icon-80.png" alt="" width="32" height="32">
+      <span>Times Ninja</span>
+    </a>
+    <nav aria-label="Quick links" class="navlinks">
+      <a href="#how" tabindex="-1">How it works</a>
+      <a href="#parents" tabindex="-1">For parents</a>
+      <a href="#price" tabindex="-1">Price</a>
+    </nav>
+  </div>
+</div>
+
 <main>
   <section id="top" class="wrap hero">
     <div class="hero-copy">
+      <!-- App screens and ninja avatars: captured from the prototype. -->
       <div class="crew" aria-hidden="true">
-        <img src="/assets/avatars/ninja-3.webp" alt="" width="50" height="50" style="--t:-6deg;--y:4px">
-        <img src="/assets/avatars/ninja-5.webp" alt="" width="58" height="58" style="--t:0deg;--y:0px">
-        <img src="/assets/avatars/ninja-1.webp" alt="" width="50" height="50" style="--t:6deg;--y:4px">
-        <img src="/assets/avatars/ninja-7.webp" alt="" width="46" height="46" style="--t:-4deg;--y:6px">
+        <img src="/screens/ninja-3.png" alt="" width="48" height="48" style="--t:-6deg;--y:4px;--ring:#e57e00">
+        <img src="/screens/ninja-5.png" alt="" width="56" height="56" style="--t:0deg;--y:0px;--ring:#e6c200">
+        <img src="/screens/ninja-1.png" alt="" width="48" height="48" style="--t:6deg;--y:4px;--ring:#1f5a23">
+        <img src="/screens/ninja-7.png" alt="" width="44" height="44" style="--t:-4deg;--y:6px;--ring:#0d4a8f">
       </div>
       <p class="eyebrow" style="color:var(--primary-ink)">TIMES TABLES · ONE BELT AT A TIME</p>
       <h1>Master times tables like a ninja.</h1>
@@ -63,6 +78,7 @@
       </ul>
     </div>
     <div class="hero-phone">
+      <img class="hero-ninja" src="/assets/ninja.webp" alt="" width="280" height="290" loading="lazy" aria-hidden="true">
       <div class="phone phone-lg">
         <img src="/screens/dojo.png" alt="Times Ninja Dojo screen" width="390" height="844" fetchpriority="high">
       </div>
@@ -102,8 +118,8 @@
       <div class="belt-scroll" tabindex="0" role="region" aria-label="The eleven belts">
         <div class="belt-path">
           <span class="belt-line" aria-hidden="true"></span>
+          <span class="belt-pin" aria-hidden="true"><img src="/screens/ninja-3.png" alt="" width="44" height="44"><span class="pin-tip"></span></span>
           <ol>
-            <li aria-hidden="true"><img class="you" src="/assets/avatars/ninja-you.webp" alt="" width="46" height="46"><span class="belt-name you-label">You</span></li>
             <li><span class="medal" style="--ring:#d4d4d4"><span><svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="mf-white" cx="30%" cy="30%" r="80%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fdfdfd"/></radialGradient></defs><circle cx="50" cy="50" r="50" fill="url(#mf-white)"/><g transform="translate(8 8) scale(.84)"><path fill="#b0b0b0" stroke="#7a7a7a" stroke-width="3" stroke-linejoin="round" d="M8,34 A42,14 0 1,1 92,34 A42,14 0 1,1 8,34 Z"/><path fill="#fefefe" d="M13.6,41 A42,14 0 0,1 86.4,41 A42,14 0 0,1 13.6,41 Z"/><path d="M13.6,41 A42,14 0 0,1 86.4,41" fill="none" stroke="#7a7a7a" stroke-opacity=".35" stroke-width="3"/><path fill="#f5f5f5" stroke="#7a7a7a" stroke-width="3" stroke-linejoin="round" d="M8,34 A42,14 0 0,0 92,34 L92,48 A42,14 0 0,1 8,48 Z"/><path d="M10,41.5 A41,14 0 0,0 90,41.5" fill="none" stroke="#7a7a7a" stroke-opacity=".55" stroke-width="1.8" stroke-dasharray="4 3"/><path d="M12,38 A40,13 0 0,0 36,46" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.5" stroke-linecap="round"/><path fill="#f5f5f5" stroke="#7a7a7a" stroke-width="3" stroke-linejoin="round" d="M45 62 L31 90 L42 94 L53 65 Z"/><path fill="#f5f5f5" stroke="#7a7a7a" stroke-width="3" stroke-linejoin="round" d="M55 62 L69 90 L58 94 L47 65 Z"/><rect fill="#f5f5f5" stroke="#7a7a7a" stroke-width="3" stroke-linejoin="round" x="39" y="44" width="22" height="22" rx="6"/><path fill="#7a7a7a" stroke="#7a7a7a" stroke-width="2" stroke-linejoin="round" d="M32.7,86.2 L31,90 L42,94 L43.6,90.2 Z"/><path fill="#7a7a7a" stroke="#7a7a7a" stroke-width="2" stroke-linejoin="round" d="M67.3,86.2 L69,90 L58,94 L56.4,90.2 Z"/><line x1="43" y1="48" x2="57" y2="62" stroke="#7a7a7a" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="round"/></g></svg></span></span><span class="belt-name">White</span></li>
             <li><span class="medal" style="--ring:#e6c200"><span><svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="mf-yellow" cx="30%" cy="30%" r="80%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff6c7"/></radialGradient></defs><circle cx="50" cy="50" r="50" fill="url(#mf-yellow)"/><g transform="translate(8 8) scale(.84)"><path fill="#b89b00" stroke="#806c00" stroke-width="3" stroke-linejoin="round" d="M8,34 A42,14 0 1,1 92,34 A42,14 0 1,1 8,34 Z"/><path fill="#fff9db" d="M13.6,41 A42,14 0 0,1 86.4,41 A42,14 0 0,1 13.6,41 Z"/><path d="M13.6,41 A42,14 0 0,1 86.4,41" fill="none" stroke="#806c00" stroke-opacity=".35" stroke-width="3"/><path fill="#ffd700" stroke="#806c00" stroke-width="3" stroke-linejoin="round" d="M8,34 A42,14 0 0,0 92,34 L92,48 A42,14 0 0,1 8,48 Z"/><path d="M10,41.5 A41,14 0 0,0 90,41.5" fill="none" stroke="#806c00" stroke-opacity=".55" stroke-width="1.8" stroke-dasharray="4 3"/><path d="M12,38 A40,13 0 0,0 36,46" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.5" stroke-linecap="round"/><path fill="#ffd700" stroke="#806c00" stroke-width="3" stroke-linejoin="round" d="M45 62 L31 90 L42 94 L53 65 Z"/><path fill="#ffd700" stroke="#806c00" stroke-width="3" stroke-linejoin="round" d="M55 62 L69 90 L58 94 L47 65 Z"/><rect fill="#ffd700" stroke="#806c00" stroke-width="3" stroke-linejoin="round" x="39" y="44" width="22" height="22" rx="6"/><path fill="#806c00" stroke="#806c00" stroke-width="2" stroke-linejoin="round" d="M32.7,86.2 L31,90 L42,94 L43.6,90.2 Z"/><path fill="#806c00" stroke="#806c00" stroke-width="2" stroke-linejoin="round" d="M67.3,86.2 L69,90 L58,94 L56.4,90.2 Z"/><line x1="43" y1="48" x2="57" y2="62" stroke="#806c00" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="round"/></g></svg></span></span><span class="belt-name">Yellow</span></li>
             <li><span class="medal" style="--ring:#e57e00"><span><svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="mf-orange" cx="30%" cy="30%" r="80%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ffe6c7"/></radialGradient></defs><circle cx="50" cy="50" r="50" fill="url(#mf-orange)"/><g transform="translate(8 8) scale(.84)"><path fill="#b86500" stroke="#804600" stroke-width="3" stroke-linejoin="round" d="M8,34 A42,14 0 1,1 92,34 A42,14 0 1,1 8,34 Z"/><path fill="#ffefdb" d="M13.6,41 A42,14 0 0,1 86.4,41 A42,14 0 0,1 13.6,41 Z"/><path d="M13.6,41 A42,14 0 0,1 86.4,41" fill="none" stroke="#804600" stroke-opacity=".35" stroke-width="3"/><path fill="#ff8c00" stroke="#804600" stroke-width="3" stroke-linejoin="round" d="M8,34 A42,14 0 0,0 92,34 L92,48 A42,14 0 0,1 8,48 Z"/><path d="M10,41.5 A41,14 0 0,0 90,41.5" fill="none" stroke="#804600" stroke-opacity=".55" stroke-width="1.8" stroke-dasharray="4 3"/><path d="M12,38 A40,13 0 0,0 36,46" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.5" stroke-linecap="round"/><path fill="#ff8c00" stroke="#804600" stroke-width="3" stroke-linejoin="round" d="M45 62 L31 90 L42 94 L53 65 Z"/><path fill="#ff8c00" stroke="#804600" stroke-width="3" stroke-linejoin="round" d="M55 62 L69 90 L58 94 L47 65 Z"/><rect fill="#ff8c00" stroke="#804600" stroke-width="3" stroke-linejoin="round" x="39" y="44" width="22" height="22" rx="6"/><path fill="#804600" stroke="#804600" stroke-width="2" stroke-linejoin="round" d="M32.7,86.2 L31,90 L42,94 L43.6,90.2 Z"/><path fill="#804600" stroke="#804600" stroke-width="2" stroke-linejoin="round" d="M67.3,86.2 L69,90 L58,94 L56.4,90.2 Z"/><line x1="43" y1="48" x2="57" y2="62" stroke="#804600" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="round"/></g></svg></span></span><span class="belt-name">Orange</span></li>
@@ -164,6 +180,19 @@
 </main>
 
 <footer class="site-footer">
+  <img class="footer-ninja" src="/assets/ninja.webp" alt="" width="110" height="114" loading="lazy" aria-hidden="true">
+  <div class="footer-x" aria-hidden="true">
+    <span style="left:4%;top:22%;font-size:30px;--r:-12deg;opacity:0.1">×</span>
+    <span style="left:13%;top:64%;font-size:18px;--r:20deg;opacity:0.08">×</span>
+    <span style="left:24%;top:30%;font-size:24px;--r:8deg;opacity:0.12">×</span>
+    <span style="left:37%;top:70%;font-size:14px;--r:-25deg;opacity:0.09">×</span>
+    <span style="left:46%;top:18%;font-size:20px;--r:35deg;opacity:0.07">×</span>
+    <span style="left:58%;top:58%;font-size:28px;--r:-8deg;opacity:0.1">×</span>
+    <span style="left:66%;top:24%;font-size:16px;--r:15deg;opacity:0.08">×</span>
+    <span style="left:77%;top:66%;font-size:22px;--r:-30deg;opacity:0.11">×</span>
+    <span style="left:86%;top:28%;font-size:14px;--r:10deg;opacity:0.07">×</span>
+    <span style="left:95%;top:60%;font-size:26px;--r:22deg;opacity:0.09">×</span>
+  </div>
   <div class="wrap-inner footer-row">
     <span>© 2026 Gyankosh Inc.</span>
     <nav aria-label="Footer">
@@ -175,5 +204,8 @@
 </footer>
 
 <script src="/stores.js" defer></script>
+<script src="/belts.js" defer></script>
+<script src="/quickbar.js" defer></script>
+<script src="/footer.js" defer></script>
 </body>
 </html>
