@@ -340,7 +340,67 @@ h2 {
 .cap p { margin: 0; color: var(--ink-muted); }
 .cap p + p { margin-top: 0.75rem; }
 
+/* ---------------- products ---------------- */
+
+.product-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+  margin-top: 2.25rem;
+}
+
+@media (min-width: 48rem) {
+  .product-grid { grid-template-columns: repeat(2, 1fr); gap: 1.75rem; }
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.5rem, 3vw, 2rem);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: #fffdf9;
+}
+
+.product .meta {
+  font-family: var(--mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin: 0 0 0.85rem;
+}
+
+.product h3 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.625rem;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+
+.product p { margin: 0 0 1.5rem; color: var(--ink-muted); }
+
+.product p strong { color: var(--ink); font-weight: 600; }
+
+.product { position: relative; }
+.product-icon { position: absolute; top: clamp(1.5rem, 3vw, 2rem); right: clamp(1.5rem, 3vw, 2rem); width: 56px; height: 56px; border-radius: 13px; box-shadow: 0 2px 8px rgba(35, 26, 19, 0.12); }
+.product-icon ~ .meta, .product-icon ~ h3 { padding-right: 4.5rem; }
+
+.product .visit {
+  margin-top: auto;
+  align-self: flex-start;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.15rem;
+}
+
+.product .visit:hover { color: var(--brand-deep); }
+
 /* ---------------- company ---------------- */
+
+.products + .company { border-top: 1px solid var(--rule); }
 
 .company .cols {
   display: grid;
@@ -519,6 +579,39 @@ footer .legal { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; }
             rather than around volume of content.
           </p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="products">
+    <div class="wrap">
+      <p class="kicker">What we make</p>
+      <h2>Our products</h2>
+
+      <div class="product-grid">
+        <article class="product">
+          <p class="meta">AI training &amp; automation · Online &amp; GTA</p>
+          <h3>Gyankosh Academy</h3>
+          <p>
+            Expert-led GenAI and machine learning <strong>courses</strong>, online
+            and in person, for everyday users and coders; private one-to-one
+            <strong>expert consultations</strong>; and <strong>for businesses</strong>,
+            team training and AI automation.
+          </p>
+          <a class="visit" href="https://academy.gyankosh.ca">academy.gyankosh.ca →</a>
+        </article>
+
+        <article class="product">
+          <img class="product-icon" src="assets/times-ninja-icon.png" alt="" width="56" height="56">
+          <p class="meta">App · iPhone, iPad &amp; Android</p>
+          <h3>Times Ninja</h3>
+          <p>
+            A times-tables practice app for children. Short daily sessions take
+            kids from ×1 to ×30, earning a new belt for every pair of tables
+            they master.
+          </p>
+          <a class="visit" href="https://timesninja.gyankosh.ca">timesninja.gyankosh.ca →</a>
+        </article>
       </div>
     </div>
   </section>
