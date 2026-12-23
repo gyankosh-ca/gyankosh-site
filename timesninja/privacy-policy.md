@@ -1,8 +1,8 @@
 # Times Ninja Privacy Policy
 
-**Last updated:** 3 December 2026
+**Last updated:** 22 December 2026
 
-Times Ninja is a times-tables practice app for children, made by Gyankosh Inc., Ontario, Canada ("we", "us"). This policy explains what the app collects, why, where it is kept, and how you can delete it. We wrote it for parents.
+Times Ninja is a times-tables and division practice app for children, made by Gyankosh Inc., Ontario, Canada ("we", "us"). This policy explains what the app collects, why, where it is kept, and how you can delete it. We wrote it for parents.
 
 **In short:** the app works without an account and without sending anything about your child anywhere. If a parent creates an account to unlock every belt, we keep only what is needed to sync progress and remember the purchase. We show no ads, sell no data and do no tracking.
 
@@ -12,20 +12,23 @@ You can use the free belts (White and Yellow) with no account. In that case ever
 
 - **Ninja profiles**: the name or nickname you type, the chosen avatar, the age group (which sets the time per question), and settings such as daily goal, sound and reminders.
 - **Progress**: belts, streaks, sessions and which facts are mastered.
-- **Parent PIN and child profile PINs**: stored only on the device, in its secure storage, as salted hashes. They are never sent to us.
+- **Parent PIN and ninja PINs**: stored on the device as salted one-way hashes, never as the PINs themselves. Without an account they are never sent to us.
 
 None of this leaves the device. Deleting the app, or using **Parent Zone → Delete all local data**, removes it.
 
 ## 2. Parent account (to unlock every belt)
 
-A parent can create an account to buy the one-time unlock and to keep progress on more than one device. Children never create accounts: signing in and buying both ask for the Parent PIN first.
+A parent can create an account to buy the one-time unlock and to keep progress on more than one device. Children never create accounts. Buying and a parent's sign-in ask for the Parent PIN first. A child can sign their own device in to the family's account with the family code (or its QR code, shown in Parent Zone) and their own ninja PIN, without the parent's password.
 
 When you create an account we collect:
 
 - **Your email address**, and the sign-in method you chose (email and password, Google, or Apple). With Google or Apple we receive only your email and an account identifier from them. With "Hide My Email", Apple gives us a private relay address.
 - **Synced progress**: the ninja profiles and progress described above, so they appear on your other devices. Profiles you keep on a device without an account are never synced.
+- **PINs**: each ninja's PIN and the Parent PIN, as salted one-way hashes, so they work on every family device. We cannot read the PINs from them. We also keep a count of wrong PINs, to slow down guessing, and whether each ninja's Lock is on.
+- **Family code**: a random code for your account, used only to sign a child's device in. You can change it in Parent Zone, which stops the old one at once.
+- **Signed-in devices**: for each device signed in to the account, the device model and system the app reports, when it was signed in and when it was last used, and which ninja signed it in. Parent Zone shows these under **Linked devices**, where you can sign a device out.
 
-We use these only to sign you in, sync your family's progress, and answer you if you contact us.
+We use these only to sign you and your children's devices in, sync your family's progress, and answer you if you contact us.
 
 ## 3. Purchases
 
@@ -58,7 +61,8 @@ Daily practice reminders are off by default. When a parent turns them on, they a
 
 | Service | What it does for us | What it receives |
 |---|---|---|
-| Supabase | Hosts the account and synced progress database | Parent email, sign-in details, synced profiles and progress, purchase records |
+| Supabase | Hosts the account and synced progress database | Parent email, sign-in details, synced profiles and progress, PIN hashes, family code, signed-in devices, purchase records |
+| Resend | Sends the sign-in, password reset and change-email codes | Parent email and the code |
 | Google Play / Apple App Store | Sells the unlock and processes payment | The random account identifier with each purchase |
 | Google / Apple sign-in (if you choose it) | Signs the parent in | Handled under Google's and Apple's own policies |
 | PostHog | Counts the four anonymous paywall events | Event name and the button that led to the screen |
@@ -68,14 +72,15 @@ Data is encrypted in transit. These providers may store data outside Canada, und
 ## 8. Keeping and deleting data
 
 - **On the device:** until you delete it in Parent Zone or remove the app.
-- **Parent account:** until you delete it. In **Parent Zone → Delete account & all data**, the account, its synced profiles, progress and purchase records are deleted from our servers. Ninjas on the device stay on it, unlinked from the account.
+- **Parent account:** until you delete it. In **Parent Zone → Delete account & all data**, the account, its synced profiles, progress, PIN hashes, family code, signed-in devices and purchase records are deleted from our servers. Ninjas on the device stay on it, unlinked from the account.
+- **Signed-in devices:** a device's record goes when it is signed out, by the child or from **Parent Zone → Linked devices**.
 - You can also email us to ask for a copy of your data or its deletion.
 
 Deleting the account does not refund a purchase; refunds go through Google Play or the App Store.
 
 ## 9. Children's privacy
 
-Times Ninja is designed for children aged 5 to 12 and follows Google Play's Families policy and Apple's guidelines for kids' apps. Children use the app without an account and give us no personal information. A ninja's name can be a nickname. Everything that involves an account, a purchase or a setting outside play sits behind the Parent PIN. A parent can review or delete the family's data at any time, as above.
+Times Ninja is designed for children aged 5 to 12 and follows Google Play's Families policy and Apple's guidelines for kids' apps. Children never create an account and give us no personal information; signing a child's device in to the family's account uses the family code and the ninja PIN the family already set. A ninja's name can be a nickname. Everything that involves an account, a purchase or a setting outside play sits behind the Parent PIN. A parent can review or delete the family's data at any time, as above.
 
 ## 10. Your rights
 
