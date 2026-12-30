@@ -89,8 +89,11 @@ section[id] { scroll-margin-top: 64px; }
 h1 { margin: 0 0 20px; font-size: 60px; line-height: 1.05; color: var(--ink); }
 .intro { margin: 0 0 32px; font-size: 18px; line-height: 28px; color: var(--ink-mute); }
 .badges { display: flex; align-items: center; gap: 12px; }
-.badges a { flex: 0 1 164px; min-width: 0; display: block; border-radius: 8px; }
-.badges img { width: 100%; height: auto; }
+.badges a { flex: none; display: block; border-radius: 8px; }
+.badges img { display: block; height: 48px; width: auto; }
+.badges a { transition: transform .15s ease, filter .15s ease; }
+.badges a:hover, .badges a:focus-visible { transform: translateY(-2px); filter: drop-shadow(0 5px 8px rgb(0 0 0 / .22)); }
+@media (prefers-reduced-motion: reduce) { .badges a { transition: none; } .badges a:hover, .badges a:focus-visible { transform: none; } }
 .badges-center { margin-top: 40px; justify-content: center; }
 .facts { margin: 32px 0 0; padding: 0; list-style: none; display: flex; gap: 12px 24px; flex-wrap: wrap; font-weight: 700; font-size: 14px; line-height: 20px; color: var(--ink); }
 .facts li { display: flex; align-items: center; gap: 8px; }
